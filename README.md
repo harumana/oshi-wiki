@@ -36,9 +36,29 @@
 
 - 브랜치 하나에 한 사람(또는 한 회차)씩: 예) `mana/asakatsu-38`, `haru/talks-1116`
 - 소스 파일과 `docs/` 빌드 결과를 같은 PR에 넣으면 머지 후 바로 사이트에 반영됩니다.
-- 파일 형식은 기존 파일을 그대로 따르면 됩니다. `articles/mana.json`은 `lead` · `overview[]` ·
-  `quick[]` · `streaming` · `memes[]` · `episodes[]` · `relations[]` · `visual` · `music` 키를 씁니다.
+- 파일 형식은 기존 파일을 그대로 따르면 됩니다(아래 표).
 - 긴 논의는 Issue에 남깁니다.
+
+### 파일 형식
+
+`data_members.json` — `{"members": [...]}`, 멤버 객체:
+`id`(파일 이름과 같은 영문 키) · `name_ko` · `name_ja` · `name_en` · `call`(부르는 이름) · `emoji` ·
+`color` · `unit` · `tagline` · `one_line` · `intro` · `keywords[]` · `regular_shows[]` ·
+`profile[]` → `{group, items[] → {k(항목), v(값), src(출처)}}`
+
+`articles/<id>.json` — 인물 장문 문서:
+`updated` · `lead` · `overview[] → {h, p}` · `quick[] → {k, v}` ·
+`streaming → {lead, items[] → {h, p}}` · `memes[] → {term, ja, desc, origin}` ·
+`episodes[] → {date, title, body, q, q_ko, src, url}` · `relations[] → {name, ja, role, desc}` ·
+`visual → {lead, outfits[]}` · `music → {lead, original[], covers[], albums[], lives[]}` · `sources[] → {label, url}`
+
+`data_episodes.json` — `{"episodes": [...]}`, 회차 객체:
+`id` · `member`(멤버 id) · `show` · `no` · `date` · `weekday` · `title` · `title_ja` · `duration` ·
+`videoId` · `status`(`full`/`partial`/`notes`/`index`/`none`) · `status_label` · `source` · `lead` ·
+`sections[] → {h, body}` · `quotes[] → {ja, ko, note}` · `terms[] → {term, desc}` · `people[]`
+
+`data_glossary.json` — `{"glossary": [...], "relations": {...}}`,
+용어 `{term, ja, cat, desc}`, 관계도 `nodes[]` · `edges[] → {a, b, label}` · `legend[]`.
 
 ## 데이터 규칙
 
