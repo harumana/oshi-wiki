@@ -54,7 +54,7 @@ https://youtu.be/ZQ0pQX-pIaA
 - 반영 제안: 가치관·말버릇 보강. 팬을 대하는 태도가 드러나는 발언이라
   overview나 memes 후보.
 
-## 4. 세라프에게 인사한 줄 알았는데 실수로 토벌 (`hPw7jNs5pAM`)
+## 4. 세라프에게 인사한 줄 알았는데 실수로 다른 사람 토벌 (`hPw7jNs5pAM`)
 
 https://youtu.be/hPw7jNs5pAM
 
