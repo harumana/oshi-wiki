@@ -574,6 +574,258 @@
     "k": "연한 점선",
     "v": "아직 직접 접점 없음"
    }
-  ]
+  ],
+  "combos": {
+   "title": "메차츠에이 8인 콤비명",
+   "subtitle": "Oriens × Dytica · 28쌍",
+   "source": "X @mego_234 2026-08-19 개인 정리본 — 비공식, 외부 위키 검증 전",
+   "source_url": "https://x.com/mego_234",
+   "note": "마나테츠 조사대는 VT 콜라보 굿즈가 있으니 공식(검정)일 수도 있어요.",
+   "members": [
+    {
+     "id": "ittetsu",
+     "name": "잇테츠",
+     "full": "사에키 잇테츠",
+     "ja": "佐伯イッテツ",
+     "emoji": "🤝"
+    },
+    {
+     "id": "wen",
+     "name": "웬",
+     "full": "아카기 웬",
+     "ja": "赤城ウェン",
+     "emoji": "🍱🦖"
+    },
+    {
+     "id": "rito",
+     "name": "리토",
+     "full": "우사미 리토",
+     "ja": "宇佐美リト",
+     "emoji": "🌩️🦒"
+    },
+    {
+     "id": "mana",
+     "name": "마나",
+     "full": "히바치 마나",
+     "ja": "緋八マナ",
+     "emoji": "🐝🤣"
+    },
+    {
+     "id": "sho",
+     "name": "쇼",
+     "full": "호시루베 쇼",
+     "ja": "星導ショウ",
+     "emoji": "🐙🌟"
+    },
+    {
+     "id": "kagetsu",
+     "name": "카게츠",
+     "full": "무라쿠모 카게츠",
+     "ja": "叢雲カゲツ",
+     "emoji": "🥷🔫"
+    },
+    {
+     "id": "row",
+     "name": "로우",
+     "full": "코야나기 로우",
+     "ja": "小柳ロウ",
+     "emoji": "👻🔪"
+    },
+    {
+     "id": "rai",
+     "name": "라이",
+     "full": "이나미 라이",
+     "ja": "伊波ライ",
+     "emoji": "💡"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "ittetsu",
+     "b": "wen",
+     "status": "broadcast",
+     "name": "카스카스",
+     "ja": "カスカス"
+    },
+    {
+     "a": "ittetsu",
+     "b": "rito",
+     "status": "official",
+     "name": "리토테츠",
+     "ja": "リトテツ"
+    },
+    {
+     "a": "ittetsu",
+     "b": "mana",
+     "status": "wiki",
+     "name": "마나테츠 조사대",
+     "ja": "マナテツ調査隊",
+     "read": "발음 · 마나테츠 쵸사타이",
+     "star": "※"
+    },
+    {
+     "a": "ittetsu",
+     "b": "sho",
+     "status": "none"
+    },
+    {
+     "a": "ittetsu",
+     "b": "kagetsu",
+     "status": "wiki",
+     "name": "사이게츠",
+     "ja": "サイゲツ"
+    },
+    {
+     "a": "ittetsu",
+     "b": "row",
+     "status": "none"
+    },
+    {
+     "a": "ittetsu",
+     "b": "rai",
+     "status": "none"
+    },
+    {
+     "a": "wen",
+     "b": "rito",
+     "status": "heard",
+     "name": "치무토모다치",
+     "ja": "チーム友達",
+     "read": "뜻 · 팀 친구"
+    },
+    {
+     "a": "wen",
+     "b": "mana",
+     "status": "none"
+    },
+    {
+     "a": "wen",
+     "b": "sho",
+     "status": "broadcast",
+     "name": "아카시루베 우요우",
+     "ja": "赤導ウョウ"
+    },
+    {
+     "a": "wen",
+     "b": "kagetsu",
+     "status": "official",
+     "name": "큥 브로",
+     "ja": "きゅんbro"
+    },
+    {
+     "a": "wen",
+     "b": "row",
+     "status": "official",
+     "name": "갸울프",
+     "ja": "ぎゃうるふ",
+     "read": "갸루 + 울프"
+    },
+    {
+     "a": "wen",
+     "b": "rai",
+     "status": "none"
+    },
+    {
+     "a": "rito",
+     "b": "mana",
+     "status": "wiki",
+     "name": "베샤리타이",
+     "ja": "べしゃり隊"
+    },
+    {
+     "a": "rito",
+     "b": "sho",
+     "status": "heard",
+     "name": "쥬노부힌",
+     "ja": "銃の部品",
+     "read": "뜻 · 총의 부품"
+    },
+    {
+     "a": "rito",
+     "b": "kagetsu",
+     "status": "none"
+    },
+    {
+     "a": "rito",
+     "b": "row",
+     "status": "none"
+    },
+    {
+     "a": "rito",
+     "b": "rai",
+     "status": "heard",
+     "name": "리트라이",
+     "ja": "リトライ"
+    },
+    {
+     "a": "mana",
+     "b": "sho",
+     "status": "wiki",
+     "name": "파치스타★",
+     "ja": "ぱちすたっ★"
+    },
+    {
+     "a": "mana",
+     "b": "kagetsu",
+     "status": "none"
+    },
+    {
+     "a": "mana",
+     "b": "row",
+     "status": "none"
+    },
+    {
+     "a": "mana",
+     "b": "rai",
+     "status": "official",
+     "name": "자붕",
+     "ja": "ざぶぅん"
+    },
+    {
+     "a": "sho",
+     "b": "kagetsu",
+     "status": "heard",
+     "name": "타코닌",
+     "ja": "タコ忍"
+    },
+    {
+     "a": "sho",
+     "b": "row",
+     "status": "official",
+     "name": "로우 앤 쇼",
+     "ja": "Rou&Sho",
+     "old": "돈타코",
+     "old_ja": "ドンタコ"
+    },
+    {
+     "a": "sho",
+     "b": "rai",
+     "status": "heard",
+     "name": "타코닉",
+     "ja": "タコニック"
+    },
+    {
+     "a": "kagetsu",
+     "b": "row",
+     "status": "heard",
+     "name": "카게로우",
+     "ja": "カゲロウ"
+    },
+    {
+     "a": "kagetsu",
+     "b": "rai",
+     "status": "heard",
+     "name": "라이게츠",
+     "ja": "ライゲツ"
+    },
+    {
+     "a": "row",
+     "b": "rai",
+     "status": "wiki",
+     "name": "코야나미",
+     "ja": "こやなみ"
+    }
+   ]
+  }
  }
 }
